@@ -1,4 +1,15 @@
 releases:
+  art2026111901:
+    assembly:
+      type: custom
+      basis:
+        assembly: "4.22.22"
+        "reference_releases!": {}
+      group:
+        "advisories!": {}
+        "shipment!": {}
+        "release_jira-": "unset"
+        upgrades: ""
   4.22.23:
     assembly:
       type: standard
